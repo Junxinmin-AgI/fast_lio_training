@@ -21,6 +21,7 @@ setup(
     entry_points={
         'console_scripts': [
             'bag_trigger_node = fast_lio_bringup.bag_trigger_node:main',
+            'generate_sample_data = fast_lio_bringup.generate_sample_data:main',
         ],
     },
 )
